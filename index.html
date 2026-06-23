@@ -1,0 +1,519 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Ana Castela | Portal dos Fãs</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+body{
+    background:#f4f4f4;
+    color:#222;
+}
+
+html{
+    scroll-behavior:smooth;
+}
+
+/* CABEÇALHO */
+
+header{
+    background:#c7772f;
+    color:white;
+    padding:20px 5%;
+    position:sticky;
+    top:0;
+    z-index:1000;
+    box-shadow:0 2px 10px rgba(0,0,0,.15);
+}
+
+.navbar{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    flex-wrap:wrap;
+}
+
+.logo h1{
+    font-size:2rem;
+}
+
+.logo p{
+    font-size:.95rem;
+}
+
+nav ul{
+    display:flex;
+    list-style:none;
+    gap:25px;
+}
+
+nav a{
+    color:white;
+    text-decoration:none;
+    font-weight:500;
+    transition:.3s;
+}
+
+nav a:hover{
+    opacity:.8;
+}
+
+/* BANNER */
+
+.banner{
+    height:500px;
+    background:
+    linear-gradient(rgba(0,0,0,.45),rgba(0,0,0,.45)),
+    url("imagens/banner.jpg.png") center center/cover no-repeat;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    text-align:center;
+    color:white;
+}
+
+.banner-content{
+    max-width:800px;
+    padding:20px;
+}
+
+.banner-content h2{
+    font-size:3rem;
+    margin-bottom:15px;
+}
+
+.banner-content p{
+    font-size:1.1rem;
+}
+
+/* CONTEÚDO */
+
+.container{
+    width:92%;
+    max-width:1400px;
+    margin:40px auto;
+    display:grid;
+    grid-template-columns:3fr 1fr;
+    gap:30px;
+}
+
+.section-title{
+    color:#c7772f;
+    margin-bottom:25px;
+    font-size:2rem;
+}
+
+/* POSTS */
+
+.posts{
+    display:grid;
+    gap:25px;
+}
+
+.post{
+    background:white;
+    border-radius:10px;
+    overflow:hidden;
+    box-shadow:0 4px 12px rgba(0,0,0,.08);
+    transition:.3s;
+}
+
+.post:hover{
+    transform:translateY(-5px);
+}
+
+.post img{
+    width:100%;
+    height:320px;
+    object-fit:cover;
+}
+
+.post-content{
+    padding:20px;
+}
+
+.post-content h3{
+    margin-bottom:10px;
+    color:#c7772f;
+}
+
+.post-content p{
+    margin-bottom:20px;
+    line-height:1.6;
+}
+
+.reactions{
+    display:flex;
+    gap:10px;
+    flex-wrap:wrap;
+}
+
+.btn{
+    border:none;
+    padding:10px 18px;
+    border-radius:6px;
+    cursor:pointer;
+    font-weight:600;
+    transition:.3s;
+}
+
+.like{
+    background:#eaf8ef;
+    color:#1d8b3d;
+}
+
+.dislike{
+    background:#fdecec;
+    color:#c0392b;
+}
+
+.like.active{
+    background:#1d8b3d;
+    color:white;
+}
+
+.dislike.active{
+    background:#c0392b;
+    color:white;
+}
+
+/* SIDEBAR */
+
+.sidebar{
+    display:flex;
+    flex-direction:column;
+    gap:20px;
+}
+
+.widget{
+    background:white;
+    padding:20px;
+    border-radius:10px;
+    box-shadow:0 4px 12px rgba(0,0,0,.08);
+}
+
+.widget h3{
+    color:#c7772f;
+    margin-bottom:12px;
+}
+
+.widget ul{
+    padding-left:20px;
+}
+
+.widget li{
+    margin-bottom:8px;
+}
+
+/* RODAPÉ */
+
+footer{
+    background:#c7772f;
+    color:white;
+    text-align:center;
+    padding:25px;
+    margin-top:40px;
+}
+
+/* RESPONSIVO */
+
+@media(max-width:900px){
+
+    .container{
+        grid-template-columns:1fr;
+    }
+
+    .navbar{
+        justify-content:center;
+        text-align:center;
+        gap:15px;
+    }
+
+    nav ul{
+        justify-content:center;
+        flex-wrap:wrap;
+    }
+
+    .banner-content h2{
+        font-size:2.2rem;
+    }
+}
+
+@media(max-width:600px){
+
+    .banner{
+        height:380px;
+    }
+
+    .banner-content h2{
+        font-size:1.8rem;
+    }
+
+    .post img{
+        height:220px;
+    }
+
+    .reactions{
+        flex-direction:column;
+    }
+}
+</style>
+</head>
+<body>
+
+<header>
+
+<div class="navbar">
+
+<div class="logo">
+<h1>Ana Castela</h1>
+<p>Portal criado por Anna Campos</p>
+</div>
+
+<nav>
+<ul>
+<li><a href="#inicio">Início</a></li>
+<li><a href="#blog">Blog</a></li>
+<li><a href="#sobre">Sobre</a></li>
+<li><a href="#destaques">Destaques</a></li>
+</ul>
+</nav>
+
+</div>
+
+</header>
+
+<section class="banner" id="inicio">
+
+<div class="banner-content">
+<h2>O Universo de Ana Castela</h2>
+<p>
+Acompanhe curiosidades, destaques e informações sobre uma das maiores artistas do sertanejo brasileiro.
+</p>
+</div>
+
+</section>
+
+<div class="container">
+
+<main>
+
+<h2 class="section-title" id="blog">Blog</h2>
+
+<div class="posts">
+
+<!-- POST 1 -->
+
+<article class="post">
+
+<img src="imagens/post1.jpg.png" alt="Ana Castela">
+
+<div class="post-content">
+
+<h3>O Fenômeno da Boiadeira</h3>
+
+<p>
+Ana Castela conquistou milhões de fãs com seu estilo autêntico, músicas de sucesso e presença marcante nos palcos.
+</p>
+
+<div class="reactions">
+
+<button class="btn like">
+👍 Like (<span class="likes">0</span>)
+</button>
+
+<button class="btn dislike">
+👎 Dislike (<span class="dislikes">0</span>)
+</button>
+
+</div>
+
+</div>
+
+</article>
+
+<!-- POST 2 -->
+
+<article class="post">
+
+<img src="imagens/post2.jpg.png" alt="Show Ana Castela">
+
+<div class="post-content">
+
+<h3>Shows que Arrastam Multidões</h3>
+
+<p>
+A artista reúne milhares de pessoas em apresentações por todo o país e segue crescendo a cada ano.
+</p>
+
+<div class="reactions">
+
+<button class="btn like">
+👍 Like (<span class="likes">0</span>)
+</button>
+
+<button class="btn dislike">
+👎 Dislike (<span class="dislikes">0</span>)
+</button>
+
+</div>
+
+</div>
+
+</article>
+
+<!-- POST 3 -->
+
+<article class="post">
+
+<img src="imagens/post3.jpg.png" alt="Ana Castela Sertanejo">
+
+<div class="post-content">
+
+<h3>Nova Geração do Sertanejo</h3>
+
+<p>
+Ana Castela representa uma nova fase da música sertaneja e inspira jovens fãs em todo o Brasil.
+</p>
+
+<div class="reactions">
+
+<button class="btn like">
+👍 Like (<span class="likes">0</span>)
+</button>
+
+<button class="btn dislike">
+👎 Dislike (<span class="dislikes">0</span>)
+</button>
+
+</div>
+
+</div>
+
+</article>
+
+</div>
+
+</main>
+
+<aside class="sidebar">
+
+<div class="widget" id="sobre">
+<h3>Sobre</h3>
+<p>
+Ana Castela é uma cantora brasileira conhecida por unir o sertanejo moderno ao estilo country e ao universo rural.
+</p>
+</div>
+
+<div class="widget" id="destaques">
+<h3>Destaques</h3>
+<ul>
+<li>Milhões de fãs nas redes sociais.</li>
+<li>Grande sucesso nas plataformas digitais.</li>
+<li>Shows em diversas regiões do Brasil.</li>
+<li>Referência da nova geração sertaneja.</li>
+</ul>
+</div>
+
+<div class="widget">
+<h3>Curiosidades</h3>
+<ul>
+<li>Conhecida como "A Boiadeira".</li>
+<li>Estilo inspirado no universo country.</li>
+<li>Popular entre o público jovem.</li>
+<li>Sucesso nacional em pouco tempo de carreira.</li>
+</ul>
+</div>
+
+<div class="widget">
+<h3>Estatísticas</h3>
+<p><strong>Popularidade:</strong> Muito alta</p>
+<p><strong>Shows:</strong> Agenda intensa</p>
+<p><strong>Fãs:</strong> Milhões em todo o Brasil</p>
+</div>
+
+</aside>
+
+</div>
+
+<footer>
+Feito por Anna Campos ♥ ♥
+</footer>
+
+<script>
+
+document.querySelectorAll(".reactions").forEach(box=>{
+
+const likeBtn = box.querySelector(".like");
+const dislikeBtn = box.querySelector(".dislike");
+
+const likes = box.querySelector(".likes");
+const dislikes = box.querySelector(".dislikes");
+
+let liked = false;
+let disliked = false;
+
+likeBtn.addEventListener("click",()=>{
+
+if(!liked){
+
+liked = true;
+likes.textContent = Number(likes.textContent)+1;
+likeBtn.classList.add("active");
+
+if(disliked){
+disliked = false;
+dislikes.textContent = Number(dislikes.textContent)-1;
+dislikeBtn.classList.remove("active");
+}
+
+}else{
+
+liked = false;
+likes.textContent = Number(likes.textContent)-1;
+likeBtn.classList.remove("active");
+
+}
+
+});
+
+dislikeBtn.addEventListener("click",()=>{
+
+if(!disliked){
+
+disliked = true;
+dislikes.textContent = Number(dislikes.textContent)+1;
+dislikeBtn.classList.add("active");
+
+if(liked){
+liked = false;
+likes.textContent = Number(likes.textContent)-1;
+likeBtn.classList.remove("active");
+}
+
+}else{
+
+disliked = false;
+dislikes.textContent = Number(dislikes.textContent)-1;
+dislikeBtn.classList.remove("active");
+
+}
+
+});
+
+});
+
+</script>
+
+</body>
+</html>
